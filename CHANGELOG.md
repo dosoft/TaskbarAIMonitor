@@ -4,6 +4,16 @@ All notable changes to TaskbarAIMonitor will be documented in this file.
 
 ## [Unreleased]
 
+## [0.2.0]
+
+- Show relative times (`2m ago`, `in 4m`) instead of clock times in the flyout header.
+- Make the word "Reset" in the Codex flyout a link to ChatGPT usage settings.
+- Show the time until the nearest Codex reset-credit expiry in the flyout and on the taskbar badge.
+- Add a Settings threshold for the amber reset-credit badge warning.
+- Report an error when a manual update check runs during an ongoing installation.
+- Show the masked DeepSeek environment key in Settings.
+- Reduce idle CPU usage and stop needless loading shimmer.
+
 ## [0.1.12]
 
 - Add a "Colored icons" toggle to Settings / Taskbar: switch it off to render all provider glyphs in the strip in a uniform neutral color instead of brand colors.
