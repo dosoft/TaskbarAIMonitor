@@ -55,6 +55,4 @@ amber through orange to red as the projection slips into deficit.
 
 ---
 
-Releases and the update feed for Taskbar AI Monitor — sources are private.
-
 <sub>© 2026 [Oleg Danilov](https://github.com/dosoft) · [MIT License](LICENSE) · [Changelog](CHANGELOG.md)</sub>
