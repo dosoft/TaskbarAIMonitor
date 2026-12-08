@@ -26,8 +26,8 @@ Windows SmartScreen may warn on the first run because the binary is unsigned:
 
 Working with AI agents all day means living inside rate limits. Instead of
 opening dashboards, the strip keeps session and weekly windows plus balances
-right on the taskbar. It toasts when a window crosses your thresholds and
-before reset credits expire, and polls faster as resets approach.
+right on the taskbar. It toasts when a window crosses your thresholds or
+starts over, and a strip badge counts down expiring Codex reset credits.
 
 And it answers the question that actually matters — not just *how much is
 left*, but *will it last*. Each bar does that math at your current pace: a
@@ -37,8 +37,8 @@ amber through orange to red as the projection slips into deficit.
 
 ## Providers
 
-- **Codex** — session and weekly windows, plan badge, reset-credit expiration
-  dates and extra usage.
+- **Codex** — session and weekly windows, plan badge, and reset credits
+  with expiration dates.
 - **Devin** — daily and weekly windows with extra-usage spend.
 - **DeepSeek** — balance with colour cues for low funds.
 
@@ -48,8 +48,8 @@ amber through orange to red as the projection slips into deficit.
   no Electron.
 - **~29 MiB working set and ~0.05 % CPU idle**, next to ~76–136 MiB for
   comparable taskbar meters.
-- **Adaptive polling** — slows down far from resets, speeds up near them;
-  threshold and quota-reset toasts.
+- **Adaptive polling** — brisk while quota moves, backing off when windows
+  sit idle; threshold and quota-reset toasts.
 - **Three widget styles**, details flyout, four settings tabs, autostart,
   per-user install with auto-updates.
 
