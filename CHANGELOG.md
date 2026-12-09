@@ -4,6 +4,13 @@ All notable changes to TaskbarAIMonitor will be documented in this file.
 
 ## [Unreleased]
 
+## [0.2.1]
+
+- Preserve the DeepSeek API key if the settings file is missing or protected key storage cannot be updated.
+- Parse numeric UTC offsets in Codex reset-credit expiry timestamps instead of misreading them as UTC.
+- Show feedback instead of silently ignoring the "Install update" click while a background update check is still running.
+- Keep the flyout inside the monitor horizontally so it no longer slides off-screen when the strip is narrow (few providers).
+
 ## [0.2.0]
 
 - Show relative times (`2m ago`, `in 4m`) instead of clock times in the flyout header.
