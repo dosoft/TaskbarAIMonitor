@@ -4,6 +4,33 @@ All notable changes to TaskbarAIMonitor will be documented in this file.
 
 ## [Unreleased]
 
+## [0.3.0]
+
+- Add an OpenCode provider with Go rolling, weekly and monthly usage limits, using `OPENCODE_API_KEY` or a saved Settings key.
+- Add provider ordering in Settings (drag or arrow keys) and on the taskbar strip (press and hold for 0.5 s, then drag), persisted across restarts.
+- Add separate Test buttons for saved and environment API keys.
+- Apply DeepSeek and OpenCode API key edits after a short pause, keep previous values visible until the new key is refreshed, and fetch immediately after the key changes or is cleared.
+- Ignore accidental surrounding spaces when saving DeepSeek and OpenCode API keys; keep the previous key and show an error in Settings if saving a new key fails.
+- Save settings and API keys atomically so an interrupted write keeps the previous copy.
+- Ignore late provider responses and key-test results after the key or provider settings change.
+- Say "invalid API key" instead of "sign-in expired" when DeepSeek or OpenCode rejects the saved key.
+- Keep the "refreshing…" status visible until a manual refresh actually finishes, and keep the refresh countdown current while the flyout is open.
+- Treat an unused OpenCode rolling window as dormant so polling backs off instead of staying on the fast interval.
+- Show an error instead of silently freezing the counters if background polling stops.
+- Show a clear message in the quota threshold toast when the provider does not report a reset time, instead of a broken "Resets ." sentence.
+- Smoothly fade the flyout and the Settings window in and out.
+- Center Settings on the monitor under the cursor and avoid a white flash on open.
+- Make the Settings window resizable (minimum 820×540), keeping the four provider-order chips at their fixed size while the Providers list and scrollbar adjust to the window size.
+- Close Settings with Escape.
+- Distinguish single and double clicks on the strip and tray: wait for a possible double click before opening the flyout, and on double click or tray Settings hide the flyout and bring Settings to the foreground.
+- Resize the flyout to fit its content when provider cards change instead of leaving empty space at the bottom.
+- Show a key icon instead of the `auth` label on the taskbar strip, with the same icon and "sign in required" in the flyout.
+- Refresh the DeepSeek balance color immediately after changing its thresholds.
+- Highlight Settings navigation items on hover.
+- Animate provider settings sections when their order changes in Settings.
+- Keep the Settings navigation indicator centered and clear of the focus outline.
+- Reduce idle work and memory: skip flyout updates while it is closed and free the Settings window's render surface after closing.
+
 ## [0.2.1]
 
 - Preserve the DeepSeek API key if the settings file is missing or protected key storage cannot be updated.
