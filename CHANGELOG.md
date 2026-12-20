@@ -4,6 +4,12 @@ All notable changes to TaskbarAIMonitor will be documented in this file.
 
 ## [Unreleased]
 
+## [0.3.1]
+
+- Give the flyout footer buttons (Refresh, Settings, Install) and the Settings window buttons a visible hover and pressed state.
+- Clean up the flyout: drop the green "live" label and the "in" prefix from countdowns, color percentages by pace tone like the taskbar strip, and show the DeepSeek balance on the right of its header instead of on a line below.
+- Paint provider icons in the flyout with their brand colors, following the Colored icons setting like the taskbar strip.
+
 ## [0.3.0]
 
 - Add an OpenCode provider with Go rolling, weekly and monthly usage limits, using `OPENCODE_API_KEY` or a saved Settings key.
