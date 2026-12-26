@@ -4,6 +4,13 @@ All notable changes to TaskbarAIMonitor will be documented in this file.
 
 ## [Unreleased]
 
+## [0.4.0]
+
+- Add a Background setting on the Taskbar tab to choose dark or light glass behind the strip; both keep bright, readable text, bars and provider icons.
+- Improve taskbar strip contrast: brighter countdown times, refined quota tones and markers, separate bar-fill and text colors, and a highlighted red empty track at 0%.
+- Color quota-threshold toasts by pace severity, tint DeepSeek balances in the flyout by the warning and critical thresholds, and highlight expiring reset credits in amber.
+- Refresh the shared UI palette with blue warning, orange high-risk, red critical and green update accents across the strip, flyout, settings and toasts.
+
 ## [0.3.1]
 
 - Give the flyout footer buttons (Refresh, Settings, Install) and the Settings window buttons a visible hover and pressed state.
