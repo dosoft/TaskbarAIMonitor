@@ -4,6 +4,11 @@ All notable changes to TaskbarAIMonitor will be documented in this file.
 
 ## [Unreleased]
 
+## [0.4.1]
+
+- Keep the pace marker at the same position on the taskbar strip and in the flyout: near the bar ends the triangle is no longer clamped inside the bar, which shifted it left on the narrow strip bar.
+- Show the "Go" subscription chip for OpenCode in the flyout: its usage endpoint returns no plan field, and the endpoint itself is Go-only.
+
 ## [0.4.0]
 
 - Add a Background setting on the Taskbar tab to choose dark or light glass behind the strip; both keep bright, readable text, bars and provider icons.
