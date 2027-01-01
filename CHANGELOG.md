@@ -4,6 +4,15 @@ All notable changes to TaskbarAIMonitor will be documented in this file.
 
 ## [Unreleased]
 
+- Automate GitHub releases with live Telegram progress and failure alerts.
+- Restore the tray icon when Windows Explorer restarts.
+
+## [0.4.2]
+
+- Keep quota notifications active while dragging provider blocks on the taskbar.
+- Show new quota readings in the open flyout during a drag and refresh the taskbar strip when the drag ends, without waiting for the next poll.
+- Rename the Codex plan labels in the flyout and Settings from `prolite`, `pro` and `promax` to Pro 100, Pro 200 and Pro 500, respectively.
+
 ## [0.4.1]
 
 - Keep the pace marker at the same position on the taskbar strip and in the flyout: near the bar ends the triangle is no longer clamped inside the bar, which shifted it left on the narrow strip bar.
