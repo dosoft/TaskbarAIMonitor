@@ -4,8 +4,13 @@ All notable changes to TaskbarAIMonitor will be documented in this file.
 
 ## [Unreleased]
 
-- Automate GitHub releases with live Telegram progress and failure alerts.
+## [0.5.0]
+
+- Add optional Codex global reset alerts with a clickable taskbar countdown and forecasts from [Codex Resets](https://codex-resets.com/).
 - Restore the tray icon when Windows Explorer restarts.
+- Flip changed taskbar digits and briefly tint decreases pink and increases mint.
+- Check Codex reset credits every 30 minutes and on manual refresh, independently of quota changes.
+- Refresh OpenCode quotas on the same schedule as Codex and Devin.
 
 ## [0.4.2]
 
